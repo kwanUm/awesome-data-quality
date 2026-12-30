@@ -29,6 +29,7 @@ TBD
 * [DataCleaner](https://github.com/datacleaner/DataCleaner)
 * [data-quality](https://github.com/Talend/data-quality) 
 * [csv-quality-gate](https://github.com/hermes-labs-ai/csv-quality-gate) - command-line CSV preflight validation tool: checks missing columns, empty files, empty cells, and duplicate rows, returning pass/warn/fail with matching exit codes before a pipeline ingests broken input. Stdlib-only, CI-ready.
+* [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - zero-dependency Node.js CLI preflight validator for Shopify and WooCommerce supplier CSV feeds: catches Excel 1.23E+11 barcode corruption, stripped GS1 leading zeros, European comma decimals, UTF-8 BOM/mojibake, non-contiguous variant handles, and CSV formula injection with CI exit codes and JSON output.
 
 ##### Geared for ML
 * [deepchecks](https://github.com/deepchecks/deepchecks) - tool for validating your machine learning models and data. Implemented test suites tailored towards ML models datasets and outputs.
